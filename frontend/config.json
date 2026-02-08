@@ -2,99 +2,99 @@
     "buttons": [
         {
             "id": 1,
-            "label": "Buy Menu",
-            "icon": "💰",
-            "key": "kp_ins"
+            "label": "Bruh",
+            "icon": "😑",
+            "key": "f1"
         },
         {
             "id": 2,
-            "label": "Drop",
-            "icon": "🔫",
-            "key": "kp_del"
+            "label": "Vine Boom",
+            "icon": "💥",
+            "key": "f2"
         },
         {
             "id": 3,
-            "label": "Grenade",
-            "icon": "💣",
-            "key": "kp_end"
+            "label": "Nope",
+            "icon": "🙅",
+            "key": "f3"
         },
         {
             "id": 4,
-            "label": "Flash",
-            "icon": "⚡",
-            "key": "kp_downarrow"
+            "label": "Yeet",
+            "icon": "🚀",
+            "key": "f4"
         },
         {
             "id": 5,
-            "label": "Smoke",
-            "icon": "💨",
-            "key": "kp_pgdn"
+            "label": "Oof",
+            "icon": "😵",
+            "key": "f5"
         },
         {
             "id": 6,
-            "label": "Molotov",
-            "icon": "🔥",
-            "key": "kp_leftarrow"
+            "label": "MLG Horn",
+            "icon": "📯",
+            "key": "f6"
         },
         {
             "id": 7,
-            "label": "Defuse",
-            "icon": "🛡️",
-            "key": "kp_5"
+            "label": "Sad Violin",
+            "icon": "🎻",
+            "key": "f7"
         },
         {
             "id": 8,
-            "label": "Reload",
-            "icon": "🔄",
-            "key": "kp_rightarrow"
+            "label": "Wow",
+            "icon": "😮",
+            "key": "f8"
         },
         {
             "id": 9,
-            "label": "Jump",
-            "icon": "⬆️",
-            "key": "kp_home"
+            "label": "To Be Continued",
+            "icon": "⏭️",
+            "key": "f9"
         },
         {
             "id": 10,
-            "label": "Crouch",
-            "icon": "⬇️",
-            "key": "kp_uparrow"
+            "label": "FBI Open Up",
+            "icon": "🚔",
+            "key": "f10"
         },
         {
             "id": 11,
-            "label": "Inspect",
-            "icon": "🔍",
-            "key": "kp_pgup"
+            "label": "Windows XP",
+            "icon": "💻",
+            "key": "f11"
         },
         {
             "id": 12,
-            "label": "Tactical",
-            "icon": "🎯",
-            "key": "f13"
+            "label": "Stop All",
+            "icon": "🛑",
+            "key": "f12"
         },
         {
             "id": 13,
-            "label": "Strategy",
-            "icon": "🗺️",
-            "key": "f14"
+            "label": "Crickets",
+            "icon": "🦗",
+            "key": "kp_ins"
         },
         {
             "id": 14,
-            "label": "Quick",
-            "icon": "⚡",
-            "key": "f15"
+            "label": "Applause",
+            "icon": "👏",
+            "key": "kp_del"
         },
         {
             "id": 15,
-            "label": "Special",
-            "icon": "⭐",
-            "key": "f16"
+            "label": "Laugh Track",
+            "icon": "😂",
+            "key": "kp_end"
         },
         {
             "id": 16,
             "label": "Custom",
-            "icon": "🎮",
-            "key": "f17"
+            "icon": "🎵",
+            "key": "kp_downarrow"
         }
     ]
 }

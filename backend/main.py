@@ -28,6 +28,25 @@ keyboard = Controller()
 
 # Key mapping from config key names to pynput keys
 KEY_MAP = {
+    # Function keys F1-F12 (commonly used for soundboards)
+    "f1": Key.f1,
+    "f2": Key.f2,
+    "f3": Key.f3,
+    "f4": Key.f4,
+    "f5": Key.f5,
+    "f6": Key.f6,
+    "f7": Key.f7,
+    "f8": Key.f8,
+    "f9": Key.f9,
+    "f10": Key.f10,
+    "f11": Key.f11,
+    "f12": Key.f12,
+    # Function keys F13-F17
+    "f13": Key.f13,
+    "f14": Key.f14,
+    "f15": Key.f15,
+    "f16": Key.f16,
+    "f17": Key.f17,
     # Numpad keys when NumLock is OFF
     "kp_ins": Key.insert,
     "kp_del": Key.delete,
@@ -40,12 +59,6 @@ KEY_MAP = {
     "kp_home": Key.home,
     "kp_uparrow": Key.up,
     "kp_pgup": Key.page_up,
-    # Function keys
-    "f13": Key.f13,
-    "f14": Key.f14,
-    "f15": Key.f15,
-    "f16": Key.f16,
-    "f17": Key.f17,
 }
 
 
@@ -106,13 +119,22 @@ app.mount("/static", StaticFiles(directory=str(Path(__file__).parent.parent / "f
 
 if __name__ == "__main__":
     import uvicorn
+    import socket
+    
+    # Get local IP address
+    hostname = socket.gethostname()
+    local_ip = socket.gethostbyname(hostname)
+    
     print("\n" + "="*60)
-    print("🎮 LITE-DECK SERVER")
+    print("🎵 LITE-DECK SOUNDBOARD CONTROLLER")
     print("="*60)
     print("⚠️  IMPORTANT: Run this server as ADMINISTRATOR")
     print("   (pynput requires elevated privileges to simulate keypresses)")
-    print("\n📱 Open in browser: http://127.0.0.1:8000")
-    print("🎯 Optimized for mobile browsers on your smartphone")
+    print("\n📱 Access URLs:")
+    print(f"   On this PC:      http://127.0.0.1:8000")
+    print(f"   On your phone:   http://{local_ip}:8000")
+    print("\n🔊 Use with Soundboard apps (Soundboard, EXP Soundboard, etc.)")
+    print("   Set your soundboard hotkeys to match the button keys!")
     print("="*60 + "\n")
     
-    uvicorn.run(app, host="127.0.0.1", port=8000, log_level="info")
+    uvicorn.run(app, host="0.0.0.0", port=8000, log_level="info")
