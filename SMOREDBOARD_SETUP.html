@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smoredboard + Lite-Deck Setup Guide</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.7;
+            color: #2c3e50;
+            background: #f5f7fa;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            padding: 50px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        h1 {
+            color: #1a1a1a;
+            font-size: 2.2rem;
+            margin-bottom: 8px;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+        }
+
+        h2 {
+            color: #1a1a1a;
+            font-size: 1.6rem;
+            margin-top: 50px;
+            margin-bottom: 20px;
+            font-weight: 600;
+            padding-bottom: 12px;
+            border-bottom: 2px solid #e8ecef;
+        }
+
+        h3 {
+            color: #2c3e50;
+            font-size: 1.2rem;
+            margin-top: 30px;
+            margin-bottom: 12px;
+            font-weight: 600;
+        }
+
+        p {
+            margin-bottom: 16px;
+            color: #4a5568;
+        }
+
+        .step {
+            background: #f8fafb;
+            border-left: 3px solid #3b82f6;
+            padding: 24px;
+            margin: 24px 0;
+            border-radius: 6px;
+        }
+
+        .step-number {
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 12px;
+        }
+
+        ul,
+        ol {
+            margin-left: 26px;
+            margin-bottom: 16px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            color: #4a5568;
+        }
+
+        code {
+            background: #f1f3f5;
+            padding: 3px 8px;
+            border-radius: 4px;
+            color: #e74c3c;
+            font-family: 'SF Mono', Monaco, 'Cascadia Code', 'Roboto Mono', Consolas, monospace;
+            font-size: 0.9em;
+        }
+
+        pre {
+            background: #2d3748;
+            padding: 18px;
+            border-radius: 6px;
+            overflow-x: auto;
+            margin: 16px 0;
+        }
+
+        pre code {
+            background: none;
+            padding: 0;
+            color: #e2e8f0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 24px 0;
+            font-size: 0.95rem;
+        }
+
+        th,
+        td {
+            padding: 14px;
+            text-align: left;
+            border: 1px solid #e8ecef;
+        }
+
+        th {
+            background: #f8fafb;
+            color: #1a1a1a;
+            font-weight: 600;
+        }
+
+        tr:nth-child(even) {
+            background: #fafbfc;
+        }
+
+        .important {
+            background: #fef5f5;
+            border-left: 3px solid #e74c3c;
+            padding: 16px;
+            margin: 16px 0;
+            border-radius: 6px;
+        }
+
+        .tip {
+            background: #f0f9ff;
+            border-left: 3px solid #3b82f6;
+            padding: 16px;
+            margin: 16px 0;
+            border-radius: 6px;
+        }
+
+        .success {
+            background: #f0fdf4;
+            border-left: 3px solid #10b981;
+            padding: 16px;
+            margin: 16px 0;
+            border-radius: 6px;
+        }
+
+        a {
+            color: #3b82f6;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .checklist {
+            list-style: none;
+            margin-left: 0;
+        }
+
+        .checklist li:before {
+            content: "✓ ";
+            margin-right: 8px;
+            color: #10b981;
+            font-weight: bold;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #e8ecef;
+            margin: 40px 0;
+        }
+
+        strong {
+            color: #1a1a1a;
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>🎵 Smoredboard + Lite-Deck Setup Guide</h1>
+        <p><strong>Complete step-by-step guide to use Lite-Deck with Smoredboard (Steam soundboard app)</strong></p>
+
+        <hr>
+
+        <h2>What is Smoredboard?</h2>
+        <p><strong>Smoredboard</strong> is a free soundboard app on Steam that lets you play sound effects through your
+            microphone in games, Discord, etc. It supports hotkeys, which makes it perfect for Lite-Deck!</p>
+        <p><a href="https://store.steampowered.com/app/1129030/Smoredboard/" target="_blank">Download Smoredboard on
+                Steam →</a></p>
+
+        <hr>
+
+        <div class="step">
+            <div class="step-number">Step 1: Install & Launch Smoredboard</div>
+
+            <ol>
+                <li><strong>Download from Steam:</strong> Open Steam → Search "Smoredboard" → Install (it's free!)</li>
+                <li><strong>Launch as Administrator:</strong>
+                    <ul>
+                        <li>Right-click Smoredboard in Steam → Properties → Set Launch Options</li>
+                        <li>Add: <code>--administrator</code> (or launch Steam as admin)</li>
+                    </ul>
+                </li>
+            </ol>
+
+            <div class="important">
+                <strong>⚠️ IMPORTANT:</strong> Hotkeys won't work without admin privileges!
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-number">Step 2: Import Your Meme Sounds</div>
+
+            <ol>
+                <li><strong>Download sound files</strong> (MP3/WAV):
+                    <ul>
+                        <li>MyInstants.com</li>
+                        <li>YouTube (use a converter)</li>
+                        <li>Reddit soundboard communities</li>
+                    </ul>
+                </li>
+                <li><strong>Add to Smoredboard:</strong> Click the "+" button → Browse to your sound file → Repeat for
+                    all sounds</li>
+                <li><strong>Organize sounds:</strong> Create categories/folders and name them clearly</li>
+            </ol>
+        </div>
+
+        <div class="step">
+            <div class="step-number">Step 3: Configure Hotkeys in Smoredboard</div>
+
+            <p>This is the <strong>most important step</strong> - assign hotkeys to match Lite-Deck buttons!</p>
+
+            <h3>How to Set Hotkeys:</h3>
+            <ol>
+                <li>Click the gear icon (⚙️) in Smoredboard</li>
+                <li>Go to the <strong>"Keybinds"</strong> tab</li>
+                <li>Make sure the <strong>keybinds toggle</strong> in the bottom left is <strong>ON (green)</strong>
+                </li>
+                <li>Click on a sound → Click the keybinds box → Press the key (e.g., F1) → Repeat for all sounds</li>
+            </ol>
+
+            <h3>Recommended Mapping:</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Sound Name</th>
+                        <th>Hotkey</th>
+                        <th>Lite-Deck Button</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Bruh.mp3</td>
+                        <td><strong>F1</strong></td>
+                        <td>Button 1</td>
+                    </tr>
+                    <tr>
+                        <td>VineBoom.mp3</td>
+                        <td><strong>F2</strong></td>
+                        <td>Button 2</td>
+                    </tr>
+                    <tr>
+                        <td>Nope.mp3</td>
+                        <td><strong>F3</strong></td>
+                        <td>Button 3</td>
+                    </tr>
+                    <tr>
+                        <td>Yeet.mp3</td>
+                        <td><strong>F4</strong></td>
+                        <td>Button 4</td>
+                    </tr>
+                    <tr>
+                        <td>Oof.mp3</td>
+                        <td><strong>F5</strong></td>
+                        <td>Button 5</td>
+                    </tr>
+                    <tr>
+                        <td>MLGHorn.mp3</td>
+                        <td><strong>F6</strong></td>
+                        <td>Button 6</td>
+                    </tr>
+                    <tr>
+                        <td>SadViolin.mp3</td>
+                        <td><strong>F7</strong></td>
+                        <td>Button 7</td>
+                    </tr>
+                    <tr>
+                        <td>Wow.mp3</td>
+                        <td><strong>F8</strong></td>
+                        <td>Button 8</td>
+                    </tr>
+                    <tr>
+                        <td>ToBeContinued.mp3</td>
+                        <td><strong>F9</strong></td>
+                        <td>Button 9</td>
+                    </tr>
+                    <tr>
+                        <td>FBIOpenUp.mp3</td>
+                        <td><strong>F10</strong></td>
+                        <td>Button 10</td>
+                    </tr>
+                    <tr>
+                        <td>WindowsXP.mp3</td>
+                        <td><strong>F11</strong></td>
+                        <td>Button 11</td>
+                    </tr>
+                    <tr>
+                        <td><em>(Stop All)</em></td>
+                        <td><strong>F12</strong></td>
+                        <td>Button 12</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="step">
+            <div class="step-number">Step 4: Test the Setup</div>
+
+            <ol>
+                <li><strong>Open Smoredboard</strong> (make sure it's running as admin!)</li>
+                <li><strong>Start Lite-Deck Server:</strong>
+                    <pre><code>cd c:\Users\Suhag\Desktop\CS\lite-deck\backend
+..\venv\Scripts\activate
+python main.py</code></pre>
+                </li>
+                <li><strong>Open browser on PC:</strong> Go to <code>http://127.0.0.1:8000</code></li>
+                <li><strong>Test each button:</strong> Click Button 1 → Should play your F1 sound</li>
+            </ol>
+
+            <div class="tip">
+                <strong>💡 Troubleshooting if not working:</strong>
+                <ul class="checklist">
+                    <li>Is Smoredboard running?</li>
+                    <li>Is keybinds toggle ON (bottom left)?</li>
+                    <li>Is Smoredboard running as Admin?</li>
+                    <li>Do hotkeys match exactly?</li>
+                    <li>Is Lite-Deck server running as Admin?</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="step">
+            <div class="step-number">Step 5: Connect Your Phone</div>
+
+            <ol>
+                <li><strong>Find your PC IP:</strong> Server shows it (e.g., <code>http://192.168.X.X:8000</code>)</li>
+                <li><strong>On your phone's browser:</strong> Go to that IP address</li>
+                <li><strong>Add to home screen:</strong>
+                    <ul>
+                        <li><strong>iOS Safari:</strong> Tap Share → Add to Home Screen</li>
+                        <li><strong>Android Chrome:</strong> Tap ⋮ → Add to Home Screen</li>
+                    </ul>
+                </li>
+                <li><strong>Test from phone:</strong> Tap buttons → Sounds should play! 🎉</li>
+            </ol>
+        </div>
+
+        <hr>
+
+        <h2>Using in Discord/Games</h2>
+
+        <p>To play sounds through your mic in Discord/games:</p>
+
+        <ol>
+            <li>Download and install <strong>VB-Audio Virtual Cable</strong></li>
+            <li>In Smoredboard settings → <strong>Audio</strong>:
+                <ul>
+                    <li>Set <strong>Playback Device</strong> to "CABLE Input"</li>
+                    <li>Set <strong>Output Device</strong> to your headphones/speakers</li>
+                </ul>
+            </li>
+            <li>In Discord/Game:
+                <ul>
+                    <li>Set microphone input to "CABLE Output"</li>
+                    <li>Now sounds play through your mic!</li>
+                </ul>
+            </li>
+        </ol>
+
+        <hr>
+
+        <h2>Quick Reference Checklist</h2>
+
+        <div class="success">
+            <h3>Smoredboard Setup:</h3>
+            <ul class="checklist">
+                <li>Run as Administrator</li>
+                <li>Keybinds toggle ON</li>
+                <li>Assign F1-F12 to your sounds</li>
+                <li>Enable Global Hotkeys</li>
+            </ul>
+
+            <h3>Lite-Deck Setup:</h3>
+            <ul class="checklist">
+                <li>Server running as Administrator</li>
+                <li>Config keys match Smoredboard</li>
+                <li>Phone on same WiFi</li>
+            </ul>
+        </div>
+
+        <hr>
+
+        <div style="text-align: center; margin-top: 40px; padding: 20px;">
+            <p style="font-size: 1.2rem;"><strong>You're all set! 🎉</strong></p>
+            <p>Now you can trigger Smoredboard sounds from your phone using Lite-Deck!</p>
+            <p style="margin-top: 20px; color: #00ff88;"><strong>Made with 💚 by ocdev</strong></p>
+        </div>
+    </div>
+</body>
+
+</html>
