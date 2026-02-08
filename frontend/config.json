@@ -1,0 +1,100 @@
+{
+    "buttons": [
+        {
+            "id": 1,
+            "label": "Buy Menu",
+            "icon": "💰",
+            "key": "kp_ins"
+        },
+        {
+            "id": 2,
+            "label": "Drop",
+            "icon": "🔫",
+            "key": "kp_del"
+        },
+        {
+            "id": 3,
+            "label": "Grenade",
+            "icon": "💣",
+            "key": "kp_end"
+        },
+        {
+            "id": 4,
+            "label": "Flash",
+            "icon": "⚡",
+            "key": "kp_downarrow"
+        },
+        {
+            "id": 5,
+            "label": "Smoke",
+            "icon": "💨",
+            "key": "kp_pgdn"
+        },
+        {
+            "id": 6,
+            "label": "Molotov",
+            "icon": "🔥",
+            "key": "kp_leftarrow"
+        },
+        {
+            "id": 7,
+            "label": "Defuse",
+            "icon": "🛡️",
+            "key": "kp_5"
+        },
+        {
+            "id": 8,
+            "label": "Reload",
+            "icon": "🔄",
+            "key": "kp_rightarrow"
+        },
+        {
+            "id": 9,
+            "label": "Jump",
+            "icon": "⬆️",
+            "key": "kp_home"
+        },
+        {
+            "id": 10,
+            "label": "Crouch",
+            "icon": "⬇️",
+            "key": "kp_uparrow"
+        },
+        {
+            "id": 11,
+            "label": "Inspect",
+            "icon": "🔍",
+            "key": "kp_pgup"
+        },
+        {
+            "id": 12,
+            "label": "Tactical",
+            "icon": "🎯",
+            "key": "f13"
+        },
+        {
+            "id": 13,
+            "label": "Strategy",
+            "icon": "🗺️",
+            "key": "f14"
+        },
+        {
+            "id": 14,
+            "label": "Quick",
+            "icon": "⚡",
+            "key": "f15"
+        },
+        {
+            "id": 15,
+            "label": "Special",
+            "icon": "⭐",
+            "key": "f16"
+        },
+        {
+            "id": 16,
+            "label": "Custom",
+            "icon": "🎮",
+            "key": "f17"
+        }
+    ]
+}

@@ -1,0 +1,322 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --neon-green: #00ff88;
+    --neon-green-glow: rgba(0, 255, 136, 0.5);
+    --dark-bg: #0a0a0a;
+    --dark-bg-secondary: #1a1a1a;
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --glass-border: rgba(255, 255, 255, 0.1);
+    --text-primary: #ffffff;
+    --text-secondary: rgba(255, 255, 255, 0.7);
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, var(--dark-bg) 0%, var(--dark-bg-secondary) 100%);
+    min-height: 100vh;
+    color: var(--text-primary);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.container {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.brand {
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+.brand-oc {
+    color: var(--text-primary);
+}
+
+.brand-dev {
+    color: var(--neon-green);
+    text-shadow: 0 0 20px var(--neon-green-glow);
+}
+
+.subtitle {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    margin-top: 4px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Glass Card Effect */
+.glass-card {
+    background: var(--glass-bg);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid var(--glass-border);
+    border-radius: 16px;
+}
+
+/* Toggle Container */
+.toggle-container {
+    padding: 20px;
+    margin-bottom: 24px;
+    transition: all 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+}
+
+.toggle-container.active {
+    border-color: var(--neon-green);
+    box-shadow: 0 0 20px rgba(0, 255, 136, 0.2);
+}
+
+.toggle-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.toggle-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.toggle-label {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.toggle-status {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--neon-green);
+    transition: all 0.3s ease;
+}
+
+.toggle-status.inactive {
+    color: #ff4444;
+}
+
+/* Toggle Switch */
+.switch {
+    position: relative;
+    display: inline-block;
+    width: 60px;
+    height: 34px;
+}
+
+.switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+.slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(255, 255, 255, 0.1);
+    transition: 0.4s;
+    border-radius: 34px;
+    border: 1px solid var(--glass-border);
+}
+
+.slider:before {
+    position: absolute;
+    content: "";
+    height: 26px;
+    width: 26px;
+    left: 4px;
+    bottom: 3px;
+    background-color: white;
+    transition: 0.4s;
+    border-radius: 50%;
+}
+
+input:checked + .slider {
+    background-color: var(--neon-green);
+    box-shadow: 0 0 15px var(--neon-green-glow);
+}
+
+input:checked + .slider:before {
+    transform: translateX(26px);
+}
+
+/* Button Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 24px;
+    flex: 1;
+}
+
+/* Button Styling */
+.deck-button {
+    aspect-ratio: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 255, 136, 0.2);
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+    min-height: 60px;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.deck-button::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    background: rgba(0, 255, 136, 0.3);
+    transform: translate(-50%, -50%);
+    transition: width 0.6s, height 0.6s;
+}
+
+.deck-button:active::before {
+    width: 300px;
+    height: 300px;
+}
+
+.deck-button-icon {
+    font-size: 24px;
+    transition: transform 0.3s ease;
+    z-index: 1;
+}
+
+.deck-button-label {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--text-primary);
+    text-align: center;
+    letter-spacing: 0.5px;
+    z-index: 1;
+}
+
+/* Hover Effects (Desktop) */
+@media (hover: hover) {
+    .deck-button:hover {
+        transform: scale(1.05);
+        border-color: var(--neon-green);
+        box-shadow: 0 0 20px var(--neon-green-glow);
+    }
+
+    .deck-button:hover .deck-button-icon {
+        transform: scale(1.1);
+    }
+}
+
+/* Active/Pressed State */
+.deck-button:active {
+    transform: scale(0.95);
+}
+
+/* Disabled State */
+.deck-button.disabled {
+    opacity: 0.4;
+    filter: grayscale(1);
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+.deck-button.disabled:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 16px 0;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+}
+
+/* Responsive Breakpoints */
+@media (min-width: 480px) {
+    .grid {
+        gap: 16px;
+    }
+
+    .deck-button {
+        min-height: 70px;
+    }
+
+    .deck-button-icon {
+        font-size: 28px;
+    }
+
+    .deck-button-label {
+        font-size: 13px;
+    }
+}
+
+@media (min-width: 768px) {
+    .container {
+        max-width: 600px;
+        padding: 32px;
+    }
+
+    .grid {
+        gap: 20px;
+    }
+
+    .deck-button {
+        min-height: 80px;
+    }
+
+    .deck-button-icon {
+        font-size: 32px;
+    }
+
+    .deck-button-label {
+        font-size: 14px;
+    }
+}
+
+/* Animations */
+@keyframes pulse {
+    0%, 100% {
+        box-shadow: 0 0 20px var(--neon-green-glow);
+    }
+    50% {
+        box-shadow: 0 0 30px var(--neon-green-glow);
+    }
+}
+
+.pulse-animation {
+    animation: pulse 2s infinite;
+}
